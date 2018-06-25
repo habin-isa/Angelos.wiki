@@ -1,0 +1,11 @@
+Once we decided on our application idea, it was time to choose the stack. We quickly narrowed our options down to either a Swift iOS application that comes with its own testing framework and has an easy to implement front-end with Storyboards. The intuitive design and automated features of this were appealing, however learning a completely new language again was daunting. On the other hand we were considering using React Native. This was appealing as we were already competent JS developers, however going down this route would involve a lot more dev ops and set up before we could start coding our model. Ultimately it was this reason that made us go for Swift.
+
+The next step? Learn a new language. Having learnt previously from picking up new languages, we knew the quickest way to learn is to get stuck in and build some simple applications. Hence we paired up and got cracking on Hello World. Building this made us realise how helpful Xcode can be as an IDE. With only 5 lines of code and some dragging and dropping, we had an application that rendered a button on a simulated iPhone, which when clicked, would implement a pop up with the message Hello World. Great stuff, this meant we could really focus on writing back end logic ASAP.
+
+Now, to dabble a little more in back end, it was time for everyone's favourite: FizzBuzz. Doing a FizzBuzz application in swift allowed us to try our hands at unit testing. This was fairly intuitive and reminded us a lot of Java and J Unit.
+
+With FizzBuzz all done, we are ready to start planning our first 2 day sprint and implementing our SCRUM approach to team projects. This would involve using Trello to post tickets, having daily stand ups and retros, as well as knowledge share sessions when pull requests are merged.
+
+This was in line with our team goals for the project which revolved around implementing best practices, both in terms of code and in terms of approach to team work.
+
+Point to note: initially we felt that the StoryBoard feature of Xcode might take away too much of the programming away from us. However after researching and talking to other devs, we realised that there was still plenty of coding ahead of us and that as a team we were focussed on building sweet back end logic and integrating cool APIs. If we have time at the end we will go back and build the front end views programmatically.
