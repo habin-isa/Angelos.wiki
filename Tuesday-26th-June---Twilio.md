@@ -1,0 +1,13 @@
+At our 9am stand up, the team were all feeling positive about our ability to write unit tests and code in Swift. We therefore decided that the objective of our first two day sprint (Tuesday and Wednesday) would be to reach our MVP - i.e. the user should be able to open the app, enter a number (which would persist if they closed and reopened the app), and then click a discrete button to send a text to the number they had entered.
+
+We decided that the first steps required to achieve our MVP were to figure out how to send a text using the Twilio API, and how to persist data in a mobile app. So we divided the two tasks in to two teams.
+
+Muzzie and I (Charly) took on the task of exploring the Twilio API. We spent a part of morning setting up a Twilio account and getting a number, and managed to get a text sending to Muzzie's phone fairly quickly by following a tutorial. However, we felt unhappy with our folder structure and that our environment variables were visible in our code. We were also getting the text to send via the command line, so it wasn't really doing what we wanted.
+
+At our post-lunch check in, we decided to play around with our app, move files, and generally break things to see what would happen. These experiments led to an issue with the package manager, Swift Package Manager, that we were using to send a post request to the Twilio API. At this point we made the decision to switch to using Cocoa Pods as our package manager. We also decided to create a new test application, and build the folder structure the way we wanted as opposed to following a tutorial. 
+
+After downloading Cocoa Pods successfully, we wrote some code which wrapped the API request in a class and a function. This meant we could then link the function to a button on the view controller. And success! We had a small mobile application that sent a text to Muzzie's phone, written how we wanted.
+
+We still weren't totally satisfied though. Our environment variables were still visible, and we were conscious that we would want to test drive the development of this feature in our final application.
+
+The team was in good spirits in the day's retro. Both the pair and the three felt confident that we would be able to meet our MVP by the end of the two day sprint. We agreed that the next day we would swap the pairs to ensure knowledge sharing, and that each group would follow a TDD approach to developing and incorporating the two main features of our App.
