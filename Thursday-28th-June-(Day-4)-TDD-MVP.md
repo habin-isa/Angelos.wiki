@@ -1,1 +1,7 @@
-We started day 4 by reflecting on what we had achieved the previous day, and each pair talked through the code they had written.
+We started day 4 by reflecting on what we had achieved the previous day, and each pair talked through the code they had written. Although we hadn't met our MVP by the end of day 3, we felt we had greatly improved our understanding of unit and UI testing. Plus we had successfully mocked Twilio, which felt like a huge accomplishment
+
+We decided that one pair should push on and finish the TDD of the basic functionality of out app, while the other could move on to investigating and building a new feature. To ensure the dissemination knowledge of the entire program throughout the team, we decided that Charly, Muzzi and Dione would finish off TDDing the MVP. Habin and Jess were set the task of figuring out how to give the user the ability to send their location.
+
+The TDD MVP group made the decision to use the pods Quick and Nimble in our unit tests, after finding the XCAssert matchers frustrating. We refactored the existing tests to include to expect given default values, and test that these values could be retrieved by getter functions. We then moved on to testing that the functions in the view controlled hooked up to our views, and used each failing test to build out the functionality of the view controller. This meant getting to play around with Xcode's record function, which pretty was fun when we had got our heads around it all.
+
+We had met our MVP by the retro at the end of the day, and the other pair had figured out a great way to send a user's location using a built in Swift function. We ended on another high, and (those who cared to) made it to the pub in time to catch the England v Belgium game. 
