@@ -1,0 +1,1 @@
+We started day 4 by reflecting on what we had achieved the previous day, and each pair talked through the code they had written.
