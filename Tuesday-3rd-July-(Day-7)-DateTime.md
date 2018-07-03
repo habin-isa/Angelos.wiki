@@ -16,7 +16,7 @@ Then inside the class DateTime:
 
 But how to test? We needed to control time somehow.
 
-Date(timeIntervalSinceReferenceDate: 10) returns the date/time 00:00:00 UTC on 1 January 2001
+Date(timeIntervalSinceReferenceDate: 10) returns the date/time 00:00:00 UTC on 1 January 2001.
 Basically, it sets the date and time to be the ultimate reference date, which can then be passed to our function in the test.
 
 This allowed us to write the following test for our formatDate() function:
