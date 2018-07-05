@@ -1,3 +1,12 @@
 We've written instructions for our app, which we envision being included in the app store (or potentially as an additional page in our app). These instructions are essential, as how to use the app is not obvious due to it being disguised as an iPhone homescreen.
 
-![](https://boygeniusreport.files.wordpress.com/2016/01/iphone-6s.jpg?quality=98&strip=all)![](http://wmstatic.global.ssl.fastly.net/ml/020518-f-bdce6e81-bc6e-4fd7-896b-f0419053b5de.png)
+![](https://boygeniusreport.files.wordpress.com/2016/01/iphone-6s.jpg?quality=98&strip=all)
+
+For our app, the row of 4 apps along the bottom each represent a different disguised feature. Clicking on them will not open safari, for example, but instead will send different types of text message or generate a fake phone call. This disguise allows the user to send messages to their emergency contacts discretely.
+
+* Clicking on the 'Phone' app will initiate a fake phone call, which lasts for a specified length of time. This feature includes a ringtone and changes the apps view to a fake call screen
+* When a user taps on 'Safari', the SOS message is sent to their emergency contacts
+* The 'Mail' app will send a custom message, which the user can enter on the settings page of the app
+* Tapping on 'Music' send a message asking the user's emergency contacts to contact the Police
+
+![](http://wmstatic.global.ssl.fastly.net/ml/020518-f-bdce6e81-bc6e-4fd7-896b-f0419053b5de.png)
