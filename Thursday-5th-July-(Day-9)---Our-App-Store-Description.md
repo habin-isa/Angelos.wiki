@@ -12,6 +12,6 @@ For our app, the row of 4 apps along the bottom each represent a different disgu
 * Tapping on 'Music' send a message asking the user's emergency contacts to contact the Police
 * Tapping on 'Settings' takes the user to the app's settings page, where they can submit their emergency contact details. From this page, they can also navigate to 'Feature Settings'
 * The 'Feature Settings' page of the app allows a user to write and save a custom message
-* If the user is sending messages or initiating phone calls frequently, this triggers an alert message which suggests that the user refers to the Helpline Directory page
+* If the user is sending messages or initiating phone calls frequently, this triggers an alert message which suggests that the user refers to the 'Helpline Directory' 
 
 ![](http://wmstatic.global.ssl.fastly.net/ml/020518-f-bdce6e81-bc6e-4fd7-896b-f0419053b5de.png)
